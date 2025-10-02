@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3 uid="uid://462sfkqgt0db"]
+
+[ext_resource type="Script" uid="uid://cng4ve81mbn4e" path="res://EnemySpawner.gd" id="1_00s5r"]
+[ext_resource type="PackedScene" uid="uid://bbre5q4i1mh5b" path="res://EnemyGhost.tscn" id="2_skt6m"]
+[ext_resource type="PackedScene" uid="uid://boo5gis24fd2m" path="res://EnemySkeleton.tscn" id="3_v140b"]
+
+[node name="EnemySpawner" type="Node"]
+script = ExtResource("1_00s5r")
+enemy_types = Array[PackedScene]([ExtResource("2_skt6m"), ExtResource("3_v140b")])
+wave_interval = 3.0

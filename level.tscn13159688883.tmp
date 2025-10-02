@@ -1,0 +1,65 @@
+[gd_scene load_steps=20 format=3 uid="uid://yly7c8c8yxdd"]
+
+[ext_resource type="Script" uid="uid://rj1khibmvkdg" path="res://Level.gd" id="1_8cye3"]
+[ext_resource type="PackedScene" uid="uid://d02qtlmmrpy0s" path="res://UI/DialogUI.tscn" id="2_4c15r"]
+[ext_resource type="PackedScene" uid="uid://dp7jpoge6y82" path="res://Enemy.tscn" id="2_oi3di"]
+[ext_resource type="Script" uid="uid://cng4ve81mbn4e" path="res://EnemySpawner.gd" id="3_0b4ue"]
+[ext_resource type="Script" uid="uid://nt57ahysr4hl" path="res://terrain_generator.gd" id="6_1ainy"]
+[ext_resource type="PackedScene" uid="uid://bakxvses5rxxe" path="res://models/GraveyardModels/pine-crooked.glb" id="6_4c15r"]
+[ext_resource type="PackedScene" uid="uid://dqk3ktjgpeh2b" path="res://models/trophy.tscn" id="6_km5ld"]
+[ext_resource type="PackedScene" uid="uid://nwe4bdg8e1q0" path="res://models/GraveyardModels/pine.glb" id="7_ait7k"]
+[ext_resource type="PackedScene" uid="uid://d25m10cnp4chs" path="res://models/GraveyardModels/pine-fall-crooked.glb" id="8_42xju"]
+[ext_resource type="PackedScene" uid="uid://cci8r6doj4s0h" path="res://models/GraveyardModels/pine-fall.glb" id="9_v7sqt"]
+[ext_resource type="PackedScene" uid="uid://3kg4d72y1v67" path="res://models/GraveyardModels/rocks.glb" id="10_ilwjd"]
+[ext_resource type="PackedScene" uid="uid://by3hlg41eaq20" path="res://models/GraveyardModels/rocks-tall.glb" id="11_y3bce"]
+[ext_resource type="PackedScene" uid="uid://bx0cebd4nxkmx" path="res://models/PlatformerModels/flowers-tall.glb" id="12_u3yai"]
+[ext_resource type="PackedScene" uid="uid://bmxwp5l56vad7" path="res://models/PlatformerModels/flowers.glb" id="13_fj6e6"]
+[ext_resource type="PackedScene" uid="uid://dv0rm3wy2fr0l" path="res://models/PlatformerModels/mushrooms.glb" id="14_2h3vt"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0b4ue"]
+size = Vector2(50, 50)
+subdivide_width = 20
+subdivide_depth = 20
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1ainy"]
+sky_top_color = Color(0.101961, 0.501961, 1, 1)
+sky_horizon_color = Color(0.101961, 0.501961, 1, 1)
+ground_bottom_color = Color(0.678431, 0.847059, 0.901961, 1)
+
+[sub_resource type="Sky" id="Sky_n6hdu"]
+sky_material = SubResource("ProceduralSkyMaterial_1ainy")
+
+[sub_resource type="Environment" id="Environment_km5ld"]
+background_mode = 2
+sky = SubResource("Sky_n6hdu")
+ambient_light_color = Color(1, 1, 1, 1)
+
+[node name="Level" type="Node3D"]
+script = ExtResource("1_8cye3")
+
+[node name="PopupPanel" parent="." instance=ExtResource("2_4c15r")]
+
+[node name="EnemySpawner" type="Node" parent="."]
+script = ExtResource("3_0b4ue")
+enemy_scene = ExtResource("2_oi3di")
+
+[node name="TerrainBody" type="StaticBody3D" parent="."]
+
+[node name="Terrain" type="MeshInstance3D" parent="TerrainBody"]
+mesh = SubResource("PlaneMesh_0b4ue")
+skeleton = NodePath("../..")
+script = ExtResource("6_1ainy")
+tree_scenes = Array[PackedScene]([ExtResource("6_4c15r"), ExtResource("7_ait7k"), ExtResource("8_42xju"), ExtResource("9_v7sqt")])
+prop_scenes = Array[PackedScene]([ExtResource("10_ilwjd"), ExtResource("11_y3bce"), ExtResource("12_u3yai"), ExtResource("13_fj6e6"), ExtResource("14_2h3vt")])
+trophy_scene = ExtResource("6_km5ld")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_km5ld")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, 0, 0, 0)
+light_energy = 2.5
+shadow_enabled = true
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.94272, 0)

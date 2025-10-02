@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cunqpwasi2wye"]
+
+[ext_resource type="Script" uid="uid://c5xknrgf4new8" path="res://MainMenu.gd" id="1_i26rj"]
+[ext_resource type="PackedScene" uid="uid://c2co3gqg2c21l" path="res://TerrainBody.tscn" id="2_eiy7p"]
+
+[node name="MainMenu" type="Node3D"]
+script = ExtResource("1_i26rj")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.925871, 0.377841, 0, -0.377841, 0.925871, 0, 1.2771, 1.47455)
+
+[node name="LevelBackground" type="Node3D" parent="."]
+
+[node name="TerrainBody" parent="LevelBackground" instance=ExtResource("2_eiy7p")]
+
+[node name="MenuPanel" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0

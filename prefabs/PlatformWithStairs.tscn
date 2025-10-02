@@ -1,0 +1,382 @@
+[gd_scene load_steps=45 format=3 uid="uid://dc6gpw0080hwf"]
+
+[ext_resource type="PackedScene" uid="uid://fesneovt1u34" path="res://models/ArenaModels/block.glb" id="2_872ee"]
+[ext_resource type="PackedScene" uid="uid://cuk7edbmmw42q" path="res://models/ArenaModels/stairs-corner.glb" id="3_t63y1"]
+[ext_resource type="PackedScene" uid="uid://c15nfaptmq2kg" path="res://models/ArenaModels/stairs-corner-inner.glb" id="4_aojyy"]
+[ext_resource type="PackedScene" uid="uid://bct6sop5wdgv5" path="res://models/ArenaModels/banner.glb" id="4_xgibq"]
+[ext_resource type="PackedScene" uid="uid://dww2vqnh0mv1m" path="res://models/ArenaModels/wall.glb" id="6_mm44e"]
+[ext_resource type="PackedScene" uid="uid://1kn3uih1rd14" path="res://models/ArenaModels/column-damaged.glb" id="7_872ee"]
+[ext_resource type="PackedScene" uid="uid://do6ehv7ath7f6" path="res://models/ArenaModels/column.glb" id="7_oxq13"]
+[ext_resource type="PackedScene" uid="uid://g5i27wxcxbmn" path="res://models/ArenaModels/stairs.glb" id="8_4sf7f"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_t63y1"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_aojyy"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_sntfj"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mm44e"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_oxq13"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4sf7f"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0m5sp"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_u7oqv"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_batha"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6e5m0"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_yl5pi"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_q3hpv"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_s0vbp"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wcaf6"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ux4a0"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ug1nc"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_etikx"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0, 0.5, 0.5, 0.5, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0qwc1"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.44998, 0, 0.5, -0.5, 0.5, -0.166699, -0.166699, 0.5, -0.5, 0.5, 0.16665, -0.5, 0.5, 0, 0.44998, 0.44998, 0.16665, 0.5, -0.216719, 0.5, -0.166699, -0.166699, 0.5, -0.216719, 0.5, 0.16665, 0.44998)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_a6skx"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.44998, 0, 0.5, -0.5, 0.5, -0.166699, -0.166699, 0.5, -0.5, 0.5, 0.16665, -0.5, 0.5, 0, 0.44998, 0.44998, 0.16665, 0.5, -0.216719, 0.5, -0.166699, -0.166699, 0.5, -0.216719, 0.5, 0.16665, 0.44998)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_oo2rc"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.44998, 0, 0.5, -0.5, 0.5, -0.166699, -0.166699, 0.5, -0.5, 0.5, 0.16665, -0.5, 0.5, 0, 0.44998, 0.44998, 0.16665, 0.5, -0.216719, 0.5, -0.166699, -0.166699, 0.5, -0.216719, 0.5, 0.16665, 0.44998)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_s3osg"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.44998, 0, 0.5, -0.5, 0.5, -0.166699, -0.166699, 0.5, -0.5, 0.5, 0.16665, -0.5, 0.5, 0, 0.44998, 0.44998, 0.16665, 0.5, -0.216719, 0.5, -0.166699, -0.166699, 0.5, -0.216719, 0.5, 0.16665, 0.44998)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_8o7vi"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.5, 0.5, 0.5, 0, 0.5, 0.5, 0.5, -0.5, -0.166699, 0.5, 0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2tc7w"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.5, 0.5, 0.5, 0, 0.5, 0.5, 0.5, -0.5, -0.166699, 0.5, 0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1wb0b"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7h8pc"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jn6xo"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_yyjw0"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_a0sn8"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xgibq"]
+points = PackedVector3Array(-0.301563, 0.779268, -0.200039, -0.301563, 0.779268, 0.19998, -0.298493, 1, -0.25002, -0.298493, 0, -0.25002, -0.298493, 1, 0.249961, -0.298493, 0, 0.249961, -0.248488, 1, -0.3, -0.248488, 0, -0.3, -0.248488, 1, 0.3, -0.248488, 0, 0.3, 0.251558, 1, -0.3, 0.251558, 0, -0.3, 0.251558, 1, 0.3, 0.251558, 0, 0.3, 0.301562, 1, -0.25002, 0.301562, 0, -0.25002, 0.301562, 1, 0.249961, 0.301562, 0, 0.249961)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_66hay"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_yrk74"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_w8w3f"]
+points = PackedVector3Array(0.5, 1, 0.3, 0.5, 2.81997e-16, 0.3, 0.5, 1, -0.3, -0.5, 1, 0.3, 0.5, 2.81997e-16, -0.3, -0.5, 2.81997e-16, 0.3, -0.5, 1, -0.3, -0.5, 2.81997e-16, -0.3)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_qqr81"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.5, 0, 0.5, -0.5, 0.5, -0.166699, 0.5, 0.5, -0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vxlx0"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.5, 0, 0.5, -0.5, 0.5, -0.166699, 0.5, 0.5, -0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_b6wlc"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.5, 0, 0.5, -0.5, 0.5, -0.166699, 0.5, 0.5, -0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h1j0g"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.5, -0.5, 0.5, 0, -0.5, -0.5, 0.16665, 0.5, 0.5, 0, 0.5, -0.5, 0.5, -0.166699, 0.5, 0.5, -0.5, 0.5, 0.16665, 0.5, 0.5, 0.5, -0.166699)
+
+[node name="PlatformWithStairs" type="Node3D"]
+
+[node name="block2" parent="." instance=ExtResource("2_872ee")]
+
+[node name="block3" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block3"]
+shape = SubResource("ConvexPolygonShape3D_t63y1")
+
+[node name="block5" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block5"]
+shape = SubResource("ConvexPolygonShape3D_aojyy")
+
+[node name="block6" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block6"]
+shape = SubResource("ConvexPolygonShape3D_sntfj")
+
+[node name="block7" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block7"]
+shape = SubResource("ConvexPolygonShape3D_mm44e")
+
+[node name="block8" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block8"]
+shape = SubResource("ConvexPolygonShape3D_oxq13")
+
+[node name="block9" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block9"]
+shape = SubResource("ConvexPolygonShape3D_4sf7f")
+
+[node name="block10" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block10"]
+shape = SubResource("ConvexPolygonShape3D_0m5sp")
+
+[node name="block11" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block11"]
+shape = SubResource("ConvexPolygonShape3D_u7oqv")
+
+[node name="block12" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block12"]
+shape = SubResource("ConvexPolygonShape3D_batha")
+
+[node name="block13" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block13"]
+shape = SubResource("ConvexPolygonShape3D_6e5m0")
+
+[node name="block14" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block14"]
+shape = SubResource("ConvexPolygonShape3D_yl5pi")
+
+[node name="block15" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block15"]
+shape = SubResource("ConvexPolygonShape3D_q3hpv")
+
+[node name="block16" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block16"]
+shape = SubResource("ConvexPolygonShape3D_s0vbp")
+
+[node name="block17" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block17"]
+shape = SubResource("ConvexPolygonShape3D_wcaf6")
+
+[node name="block18" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block18"]
+shape = SubResource("ConvexPolygonShape3D_ux4a0")
+
+[node name="block19" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block19"]
+shape = SubResource("ConvexPolygonShape3D_ug1nc")
+
+[node name="block4" parent="." instance=ExtResource("2_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="block4"]
+shape = SubResource("ConvexPolygonShape3D_etikx")
+
+[node name="stairs-corner2" parent="." instance=ExtResource("3_t63y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner2"]
+shape = SubResource("ConvexPolygonShape3D_0qwc1")
+
+[node name="stairs-corner3" parent="." instance=ExtResource("3_t63y1")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4, 0, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner3"]
+shape = SubResource("ConvexPolygonShape3D_a6skx")
+
+[node name="stairs-corner4" parent="." instance=ExtResource("3_t63y1")]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -3, 0, -3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner4"]
+shape = SubResource("ConvexPolygonShape3D_oo2rc")
+
+[node name="stairs-corner5" parent="." instance=ExtResource("3_t63y1")]
+transform = Transform3D(1.31134e-07, 0, 1, 0, 1, 0, -1, 0, 1.31134e-07, -1, 0, -3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner5"]
+shape = SubResource("ConvexPolygonShape3D_s3osg")
+
+[node name="stairs-corner-inner2" parent="." instance=ExtResource("4_aojyy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner-inner2"]
+shape = SubResource("ConvexPolygonShape3D_8o7vi")
+
+[node name="stairs-corner-inner3" parent="." instance=ExtResource("4_aojyy")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4, 0, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs-corner-inner3"]
+shape = SubResource("ConvexPolygonShape3D_2tc7w")
+
+[node name="banner2" parent="." instance=ExtResource("4_xgibq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.5, 0)
+
+[node name="wall2" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.5, -2.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall2"]
+shape = SubResource("ConvexPolygonShape3D_1wb0b")
+
+[node name="wall4" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -2.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall4"]
+shape = SubResource("ConvexPolygonShape3D_7h8pc")
+
+[node name="wall6" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0.2, 0.5, -1.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall6"]
+shape = SubResource("ConvexPolygonShape3D_jn6xo")
+
+[node name="wall9" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0.2, 0.5, -0.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall9"]
+shape = SubResource("ConvexPolygonShape3D_yyjw0")
+
+[node name="wall7" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -4.2, 0.5, -1.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall7"]
+shape = SubResource("ConvexPolygonShape3D_a0sn8")
+
+[node name="column2" parent="." instance=ExtResource("7_oxq13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0.5, 0.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="column2"]
+shape = SubResource("ConvexPolygonShape3D_xgibq")
+
+[node name="column-damaged2" parent="." instance=ExtResource("7_872ee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.5, 0.4)
+
+[node name="wall8" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -4.2, 0.5, -0.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall8"]
+shape = SubResource("ConvexPolygonShape3D_66hay")
+
+[node name="wall3" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.5, -2.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall3"]
+shape = SubResource("ConvexPolygonShape3D_yrk74")
+
+[node name="wall5" parent="." instance=ExtResource("6_mm44e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.5, -2.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall5"]
+shape = SubResource("ConvexPolygonShape3D_w8w3f")
+
+[node name="stairs2" parent="." instance=ExtResource("8_4sf7f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs2"]
+shape = SubResource("ConvexPolygonShape3D_qqr81")
+
+[node name="stairs5" parent="." instance=ExtResource("8_4sf7f")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2, 0, -3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs5"]
+shape = SubResource("ConvexPolygonShape3D_vxlx0")
+
+[node name="stairs3" parent="." instance=ExtResource("8_4sf7f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs3"]
+shape = SubResource("ConvexPolygonShape3D_b6wlc")
+
+[node name="stairs4" parent="." instance=ExtResource("8_4sf7f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stairs4"]
+shape = SubResource("ConvexPolygonShape3D_h1j0g")
+
+[editable path="block2"]
+[editable path="block3"]
+[editable path="block5"]
+[editable path="block6"]
+[editable path="block7"]
+[editable path="block8"]
+[editable path="block9"]
+[editable path="block10"]
+[editable path="block11"]
+[editable path="block12"]
+[editable path="block13"]
+[editable path="block14"]
+[editable path="block15"]
+[editable path="block16"]
+[editable path="block17"]
+[editable path="block18"]
+[editable path="block19"]
+[editable path="block4"]
+[editable path="stairs-corner2"]
+[editable path="stairs-corner3"]
+[editable path="stairs-corner4"]
+[editable path="stairs-corner5"]
+[editable path="stairs-corner-inner2"]
+[editable path="stairs-corner-inner3"]
+[editable path="wall2"]
+[editable path="wall4"]
+[editable path="wall6"]
+[editable path="wall9"]
+[editable path="wall7"]
+[editable path="column2"]
+[editable path="wall8"]
+[editable path="wall3"]
+[editable path="wall5"]
+[editable path="stairs2"]
+[editable path="stairs5"]
+[editable path="stairs3"]
+[editable path="stairs4"]

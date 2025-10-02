@@ -1,0 +1,17 @@
+[gd_scene load_steps=6 format=3 uid="uid://c2co3gqg2c21l"]
+
+[ext_resource type="Script" uid="uid://nt57ahysr4hl" path="res://terrain_generator.gd" id="1_768gp"]
+[ext_resource type="PackedScene" uid="uid://dc6gpw0080hwf" path="res://prefabs/PlatformWithStairs.tscn" id="2_dxm4c"]
+[ext_resource type="PackedScene" uid="uid://d331dni7l0nyh" path="res://models/ArenaModels/tree.glb" id="2_yblu1"]
+[ext_resource type="PackedScene" uid="uid://b45i8kdjx2sif" path="res://prefabs/PlatformSet1.tscn" id="4_dxm4c"]
+[ext_resource type="PackedScene" uid="uid://cqdsjw4hega7m" path="res://models/ArenaModels/bricks.glb" id="5_dxm4c"]
+
+[node name="TerrainBody" type="StaticBody3D"]
+
+[node name="Terrain" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0259285, 0, 0)
+skeleton = NodePath("../..")
+script = ExtResource("1_768gp")
+prefab_scenes = Array[PackedScene]([ExtResource("2_dxm4c"), ExtResource("4_dxm4c")])
+tree_scenes = Array[PackedScene]([ExtResource("2_yblu1")])
+prop_scenes = Array[PackedScene]([ExtResource("5_dxm4c")])
